@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efeito Parallax no Texto</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: serif;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    .card {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    /* Estilo principal do título */
+    .title {
+      font-size: 14vw;
+      font-weight: 900;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      line-height: 1;
+
+      /* Recorta a imagem no texto */
+      background-size: cover;
+      background-position: center;
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+
+      /* FIXA a imagem em relação à viewport/janela para o efeito Parallax */
+      background-attachment: fixed;
+    }
+
+    /* Imagens de fundo das cidades */
+    .giza .title {
+      background-image: url(giza2.jpg);
+    }
+
+    .paris .title {
+      background-image: url(paris.jpg);
+    }
+
+    .dubai .title {
+      background-image: url(dubai.jpg);
+    }
+
+    .new-york .title {
+      background-image: url(nwey.jpg);
+    }
+
+    .description {
+      max-width: 700px;
+      margin-top: 25px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .btn-read-more {
+      margin-top: 20px;
+      padding: 8px 20px;
+      border: 1px solid #333;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-read-more:hover {
+      background-color: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Seção GIZA -->
+  <section class="card giza">
+    <h1 class="title">GIZA</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestiae esse sunt architecto eaque doloreque.
+    </p>
+    <button class="btn-read-more">Read More</button>
+  </section>
+
+  <!-- Seção PARIS -->
+  <section class="card paris">
+    <h1 class="title">PARIS</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestiae esse sunt architecto eaque doloreque.
+    </p>
+    <button class="btn-read-more">Read More</button>
+  </section>
+
+  <!-- Seção DUBAI -->
+  <section class="card dubai">
+    <h1 class="title">DUBAI</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestiae esse sunt architecto eaque doloreque.
+    </p>
+    <button class="btn-read-more">Read More</button>
+  </section>
+
+  <!-- Seção NEW YORK -->
+  <section class="card new-york">
+    <h1 class="title">NEW YORK</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestiae esse sunt architecto eaque doloreque.
+    </p>
+    <button class="btn-read-more">Read More</button>
+  </section>
+
+</body>
+</html>
